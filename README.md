@@ -14,7 +14,7 @@ Watch magazines, casings and speedloaders tumble and stack after a reload. Drops
 | --- | --- |
 | [DLL · 最新正式版 / Latest stable](https://github.com/BOoOB33/WMagDrop/releases/latest/download/WMagDrop-L4N-DLL.zip) | 已有配套 VPK 时选此包。Requires the matching VPK. This link skips pre-releases. |
 | [完整包 · DLL + VPK](https://github.com/BOoOB33/WMagDrop/releases/latest/download/WMagDrop-L4N.zip) | 首次安装或 VPK 较旧时选此包，需 L4N。Use this for a fresh install or an older VPK. Requires L4N. Disable any other W MagDrop VPK. |
-| [模型工程 · Model projects](https://github.com/BOoOB33/WMagDrop/raw/refs/heads/main/latest/WMagDrop-Model-Projects-1.2.1.zip) | 制作专属掉落模型时使用，含中英文教程。Optional templates for custom models with bilingual guides. |
+| [模型工程 · Model projects](https://github.com/BOoOB33/WMagDrop/raw/refs/heads/main/latest/WMagDrop-Model-Projects.zip) | 制作专属掉落模型时使用，含中英文教程。Optional templates for custom models with bilingual guides. |
 
 [SHA-256 校验值 · Checksums](SHA256.txt)
 

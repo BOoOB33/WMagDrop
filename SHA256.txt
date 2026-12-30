@@ -7,5 +7,6 @@ fd91baf543b055f584988e055b5cd727dfd17a993ea9f9c7734785a8243a780c  images/WMD-ins
 22f58c17f382cea58cc97a84c4522e366bb95d02790beea3bc4afab8d5605490  latest/WMagDrop-L4N-1.2.1.zip
 8ccd38155ccac1dcc3cf680b61706437f6b61e9275163a312a08d4a8dfb8841a  latest/WMagDrop-L4N-DLL-1.2.1.zip
 03b0835e43c8c5af278556c80a336fe231689cacd3cc8ee8f14921538d2d656b  latest/WMagDrop-Model-Projects-1.2.1.zip
+03b0835e43c8c5af278556c80a336fe231689cacd3cc8ee8f14921538d2d656b  latest/WMagDrop-Model-Projects.zip
 aa9a7eda653a40071f31c1f16e0aa910d03bf5b1e38362001daace50e3efff0d  releases/download/v1.2.2/WMagDrop-L4N-DLL.zip
 8c99b4eb17d05b4588dbabd8ee88cd2cea6b56ef4455245a38459ad50483e9d7  releases/download/v1.2.2/WMagDrop-L4N.zip
