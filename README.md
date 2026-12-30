@@ -1,6 +1,6 @@
 # W MagDrop
 
-**[DLL 最新版下载 · Download latest DLL](https://github.com/BOoOB33/WMagDrop/raw/refs/heads/main/latest/WMagDrop-L4N-DLL-1.2.1.zip)**　·　[旧版本 · Previous versions](HISTORY.md)
+**[DLL 最新版下载 · Download latest DLL](https://github.com/BOoOB33/WMagDrop/releases/latest/download/WMagDrop-L4N-DLL.zip)**　·　[旧版本 · Previous versions](HISTORY.md)
 
 [Steam 创意工坊 · Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865016218)  ·  [中文安装](docs/Install-ZH.md)  ·  [Install in English](docs/Install-EN.md)  ·  [武器作者](docs/Authors-ZH.md)  ·  [Mod authors](docs/Authors-EN.md)
 
@@ -12,21 +12,21 @@ Watch magazines, casings and speedloaders tumble and stack after a reload. Drops
 
 | 版本 · Version | 适用场景 · Use case |
 | --- | --- |
-| [L4N 1.2.1 · DLL](https://github.com/BOoOB33/WMagDrop/raw/refs/heads/main/latest/WMagDrop-L4N-DLL-1.2.1.zip) | 已订阅工坊的玩家下载此包，另需 Windows 版 L4N。Workshop subscribers need this DLL and L4N for Windows. |
-| [L4N 1.2.1 · DLL + VPK](https://github.com/BOoOB33/WMagDrop/raw/refs/heads/main/latest/WMagDrop-L4N-1.2.1.zip) | 离线安装，仍需 L4N。Offline package for users with L4N. Disable the Workshop copy first. |
+| [DLL · 最新正式版 / Latest stable](https://github.com/BOoOB33/WMagDrop/releases/latest/download/WMagDrop-L4N-DLL.zip) | 已有配套 VPK 时选此包。Requires the matching VPK. This link skips pre-releases. |
+| [完整包 · DLL + VPK](https://github.com/BOoOB33/WMagDrop/releases/latest/download/WMagDrop-L4N.zip) | 首次安装或 VPK 较旧时选此包，需 L4N。Use this for a fresh install or an older VPK. Requires L4N. Disable any other W MagDrop VPK. |
 | [模型工程 · Model projects](https://github.com/BOoOB33/WMagDrop/raw/refs/heads/main/latest/WMagDrop-Model-Projects-1.2.1.zip) | 制作专属掉落模型时使用，含中英文教程。Optional templates for custom models with bilingual guides. |
 
 [SHA-256 校验值 · Checksums](SHA256.txt)
 
-## 1.2.1 正式版 · Stable release
+## 1.2.2 正式版 · Stable release
 
-弹匣下落、翻滚时会在两次物理更新之间平滑移动。击中已经停稳的弹匣，它会再次弹起、翻滚。打在旁边的地面上不会触发范围推力。
+**右键推击**　靠近地上的弹匣，低头对准它按右键。推到边缘时，翻滚方向会改变。连续推击会保留惯性，堆叠时露在外面的弹匣先受力。走过弹匣不会踢动它。射击反馈和 13 秒保留、2 秒淡出的设定不变。
 
-Drops now move and rotate smoothly between physics updates. A direct hit can knock a stationary magazine into the air and set it spinning. Nearby impacts do not apply a radial push.
+**Right-click shove**　Look down at a nearby magazine and right-click. A glancing shove changes how it tumbles. Repeated shoves preserve momentum. The exposed magazine in a stack moves first. Walking through drops leaves them alone. Bullet impacts and the 13-second hold plus 2-second fade are unchanged.
 
-已安装 1.2.0 的玩家只需退出游戏，替换 bin/neko/plugins/WMagDrop.dll，再启动游戏。VPK 仍显示 1.2.0，这是正常的。作者包补齐了双语枪名和教程，已有模型与 QC 无需重编。
+**从 1.2.1 升级**　推击需要房主启用 1.2.2 VPK。若工坊版仍旧，请停用旧版并解压完整包。已装 1.2.2 配套 VPK 的玩家只需 DLL 包。与 1.2.2 Classic 预发布版文件一致，已装该版无需替换。已有武器模型和 QC 无需重编。
 
-Upgrading from 1.2.0? Exit the game, replace bin/neko/plugins/WMagDrop.dll and restart. The VPK still shows 1.2.0. The author package includes bilingual weapon names and updated guides. Existing models and QC files need no changes.
+**Upgrading from 1.2.1**　The host needs the 1.2.2 VPK for shoves. If the Workshop copy is older, disable it and use the full package. With the matching VPK installed, use the DLL package. The files match the 1.2.2 Classic pre-release. Existing Classic users can keep their installation. No weapon model or QC changes are needed.
 
 ## 安装 · Installation
 
@@ -34,4 +34,5 @@ Upgrading from 1.2.0? Exit the game, replace bin/neko/plugins/WMagDrop.dll and r
 
 Exit the game and merge the extracted `bin` folder into the directory containing `left4dead2.exe`. Check for `bin/neko/plugins/WMagDrop.dll`. The host enables the VPK. Each viewer needs L4N, the DLL and the VPK. Workshop updates cover the VPK only. Update the DLL manually.
 
-本机开房已测试。双机联机与专用服务器尚未验证。Tested on a Windows listen server. Two-PC play and dedicated servers remain unverified.
+推击物理已用 19 个模型离线测试。最终版尚未进图对照或验证多人联机。
+Shove physics passed offline tests with 19 models. In-game comparison and multiplayer testing are pending.

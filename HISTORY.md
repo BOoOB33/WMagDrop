@@ -3,6 +3,13 @@
 按发布时间从新到旧排列。每次只使用一个版本。  
 Releases are listed from newest to oldest. Use one version at a time.
 
+## L4N 1.2.1
+
+[DLL](https://github.com/BOoOB33/WMagDrop/releases/download/v1.2.1/WMagDrop-L4N-DLL.zip) · [DLL + VPK](latest/WMagDrop-L4N-1.2.1.zip) · [模型工程 · Model projects](latest/WMagDrop-Model-Projects-1.2.1.zip)
+
+支持平滑翻滚和射击反馈。回退时，退出游戏，停用其他版本，使用这一行的完整包。
+Includes smooth movement and bullet impacts. To roll back, exit the game, disable other versions and use the full package above.
+
 ## L4N 1.2.0
 
 [DLL](https://github.com/BOoOB33/WMagDrop/raw/refs/heads/main/archive/1.2.0/WMagDrop-L4N-DLL-1.2.0.zip) · [DLL + VPK](https://github.com/BOoOB33/WMagDrop/raw/refs/heads/main/archive/1.2.0/WMagDrop-L4N-1.2.0.zip) · [模型工程 · Model projects](https://github.com/BOoOB33/WMagDrop/raw/refs/heads/main/archive/1.2.0/WMagDrop-Model-Projects-1.2.0.zip)
